@@ -1,4 +1,4 @@
-# Welcome to the BloomUp
+# Welcome to BloomUp: Habit Tracker
 
 # Sprint 1
 - Youtube link: [1st sprint video](https://youtu.be/z-p-CjOjcNQ)
