@@ -1,4 +1,8 @@
-# Welcome to the BloomUp: Habit Tracker for Students
+# Welcome to the BloomUp
+
+# Sprint 1
+- Youtube link: [1st sprint video](https://youtu.be/z-p-CjOjcNQ)
+- Google Doc: [BloomUp_proposal](https://docs.google.com/document/d/1SbqJxDzCeouo_gEf_Rshsd-D2RGFNPK-2LkpiJmc81s/edit?usp=sharing)
 
 ## Background
 BloomUp is a web-based platform created to help students build steady study and self-care habits. Many students struggle to keep good routines because of busy schedules, heavy workloads, and stress, which often lowers motivation. BloomUp is designed with students in mind. It combines clear habit tracking with motivational feedback and includes a special feature called the Gratitude Jar.
