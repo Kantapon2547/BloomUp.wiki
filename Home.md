@@ -20,6 +20,6 @@ Here are the key resources to better understand and contribute to the project:
 - Google Doc: [BloomUp_proposal](https://docs.google.com/document/d/1SbqJxDzCeouo_gEf_Rshsd-D2RGFNPK-2LkpiJmc81s/edit?usp=sharing)
 
 # Sprint 2
-- Youtube link:[2nd sprint video](https://youtu.be/9b6vsmle2pA?feature=shared)
+- Youtube link: [2nd sprint video](https://youtu.be/9b6vsmle2pA?feature=shared)
 
 
