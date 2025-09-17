@@ -8,7 +8,7 @@
 Here are the key resources to better understand and contribute to the project:
 
 * [Background and Objective](https://github.com/Kantapon2547/BloomUp/wiki/Background-and-Objective): Explore the project's goals, objectives, and overall scope.
-* [User Stories](): Discover the user needs and features we're addressing.
+* [User Stories](https://github.com/Kantapon2547/BloomUp/wiki/User-Stories): Discover the user needs and features we're addressing.
 * [Requirements](): View the technical and functional requirements of the project.
 * [Project Plan](): Check out the roadmap and timeline for project milestones.
 * [Project Diagrams](): Visual representations of the system architecture and workflows.
