@@ -7,12 +7,12 @@
 # Information Hub
 Here are the key resources to better understand and contribute to the project:
 
-* [Vision and Scope](https://github.com/MoneyMap-Project/MoneyMap/wiki/Vision-and-Scope): Explore the project's goals, objectives, and overall scope.
-* [User Stories](https://github.com/MoneyMap-Project/MoneyMap/wiki/User-Stories): Discover the user needs and features we're addressing.
-* [Requirements](https://github.com/MoneyMap-Project/MoneyMap/wiki/Requirements): View the technical and functional requirements of the project.
-* [Project Plan](https://github.com/MoneyMap-Project/MoneyMap/wiki/Project--Plan): Check out the roadmap and timeline for project milestones.
-* [Project Diagrams](https://github.com/MoneyMap-Project/MoneyMap/wiki/Project-Diagrams): Visual representations of the system architecture and workflows.
-* [Installation](https://github.com/MoneyMap-Project/MoneyMap/wiki/Installation): Follow the step-by-step guide to set up the project locally.
+* [Background and Objective](https://github.com/Kantapon2547/BloomUp/wiki/Background-and-Objective): Explore the project's goals, objectives, and overall scope.
+* [User Stories](): Discover the user needs and features we're addressing.
+* [Requirements](): View the technical and functional requirements of the project.
+* [Project Plan](): Check out the roadmap and timeline for project milestones.
+* [Project Diagrams](): Visual representations of the system architecture and workflows.
+* [Installation](): Follow the step-by-step guide to set up the project locally.
 
 
 # Sprint 1
