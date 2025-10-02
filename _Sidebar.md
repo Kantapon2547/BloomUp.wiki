@@ -1,4 +1,4 @@
-# 📚 Project Wiki
+# 🌱 BloomUp Wiki
 
 - [Home](Home)
 - [Background and Objective](Background-and-Objective)
