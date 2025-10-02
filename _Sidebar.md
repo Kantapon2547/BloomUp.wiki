@@ -1,5 +1,5 @@
 # 🌱 BloomUp Wiki
-
+# Quick Navigation
 - [Home](Home)
 - [Background and Objective](Background-and-Objective)
 - [Project Plan](Project-Plan)
