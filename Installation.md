@@ -1,4 +1,6 @@
-## 🛠️ Development Setup
+# BloomUp Installation Guide
+
+## Installation Steps
 
 Follow these steps to get the project running locally:
 
