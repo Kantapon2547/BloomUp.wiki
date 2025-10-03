@@ -11,5 +11,5 @@
 * [Project Plan](Project-Plan): Check out the roadmap and timeline for project milestones.
 * [Project Diagrams](): Visual representations of the system architecture and workflows.
 * [Requirements](): View the technical and functional requirements of the project.
-* [Installation](Installation): Follow the step-by-step guide to set up the project locally.
+* [Installation Guide](Installation): Follow the step-by-step guide to set up the project locally.
 * [Presentation Video](https://github.com/Kantapon2547/BloomUp/wiki/Presentation-Videos): Project presentation video summarizing key ideas and outcomes.
