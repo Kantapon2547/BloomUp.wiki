@@ -3,7 +3,17 @@
 ## Installation Steps
 
 Follow these steps to get the project running locally:
+---
 
+## Prerequisites
+Before starting, make sure you have the following installed:
+
+- **Node.js** (>= 16.x recommended)  
+- **npm** (comes with Node.js)  
+- **Docker** (>= 20.x)  
+- **Docker Compose** (>= 2.x)  
+
+---
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/Kantapon2547/BloomUp.git
@@ -25,6 +35,16 @@ To remove containers, networks, and volumes:
 
 ```bash
 docker-compose down -v
+```
+
+### Alternative: Run Frontend Manually
+
+If you only want to run the React frontend without Docker:
+
+```bash
+cd frontend
+npm install
+npm start
 ```
 
 ### 3. Access the Services
