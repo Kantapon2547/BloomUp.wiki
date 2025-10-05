@@ -9,7 +9,7 @@
 * [User Stories](User-Stories): Discover the user needs and features we're addressing.
 * [Project Proposal](https://docs.google.com/document/d/1SbqJxDzCeouo_gEf_Rshsd-D2RGFNPK-2LkpiJmc81s/edit?usp=sharing): Detailed proposal document with scope, methods, and objectives.
 * [Project Plan](Project-Plan): Check out the roadmap and timeline for project milestones.
-* [Project Diagrams](): Visual representations of the system architecture and workflows.
+* [Project Diagram](Project-Diagram): Visual representations of the system architecture and workflows.
 * [Requirements](): View the technical and functional requirements of the project.
 * [Installation Guide](Installation): Follow the step-by-step guide to set up the project locally.
 * [Presentation Video](https://github.com/Kantapon2547/BloomUp/wiki/Presentation-Videos): Project presentation video summarizing key ideas and outcomes.
