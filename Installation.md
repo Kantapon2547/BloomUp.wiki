@@ -23,18 +23,18 @@ cd BloomUp
 Build and start all services (API, Client, PostgreSQL, and pgAdmin):
 
 ```bash
-docker-compose up --build
+docker compose up --build
 ```
 To stop the containers, press CTRL + C or run:
 
 ```bash
-docker-compose down
+docker compose down
 ```
 
 To remove containers, networks, and volumes:
 
 ```bash
-docker-compose down -v
+docker compose down -v
 ```
 
 ### Alternative: Run Frontend Manually
