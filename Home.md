@@ -1,7 +1,7 @@
 # 🌱 Welcome to BloomUp Habit Tracker Wiki
 
 
-![Screenshot 2025-09-17 214104](https://github.com/user-attachments/assets/9db86480-f639-428e-971b-d1ba348825e5)
+![Screenshot 2025-10-25 145646](https://github.com/user-attachments/assets/1ada6692-b50f-42e0-8129-db33768c5661)
 
 
 # Information Hub
