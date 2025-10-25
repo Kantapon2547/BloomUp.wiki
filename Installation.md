@@ -19,7 +19,13 @@ Before starting, make sure you have the following installed:
 git clone https://github.com/Kantapon2547/BloomUp.git
 cd BloomUp
 ```
-### 2. Run with Docker Compose
+### 2. Install Dependencies
+```bash
+# Install required packages
+pip install -r requirements.txt
+```
+
+### 3. Run with Docker Compose
 Build and start all services (API, Client, PostgreSQL, and pgAdmin):
 
 ```bash
@@ -47,6 +53,6 @@ npm install
 npm start
 ```
 
-### 3. Access the Services
+### 4. Access the Services
 
 - 🌐 Frontend (React Client): http://localhost:3000
