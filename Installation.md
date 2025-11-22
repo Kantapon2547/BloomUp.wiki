@@ -43,16 +43,6 @@ To remove containers, networks, and volumes:
 docker compose down -v
 ```
 
-### Alternative: Run Frontend Manually
-
-If you only want to run the React frontend without Docker:
-
-```bash
-cd frontend
-npm install
-npm start
-```
-
 ### 4. Access the Services
 
 - 🌐 Frontend (React Client): http://localhost:3000
