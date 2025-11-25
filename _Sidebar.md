@@ -6,5 +6,6 @@
 - [Installation Guide](Installation)
 - [User Stories](User-Stories)
 - [Project Diagram](Project-Diagram)
+- [Usecase Diagram](Usecase-Diagram)
 - [Project Proposal (Doc)](https://docs.google.com/document/d/1SbqJxDzCeouo_gEf_Rshsd-D2RGFNPK-2LkpiJmc81s/edit?usp=sharing)
 - [Presentation Videos](https://www.youtube.com/playlist?list=PLnMKxzWlc8cENS7XMEbMGlcxdWlItOkLG)
