@@ -3,7 +3,8 @@
 
 ![Screenshot 2025-10-25 145646](https://github.com/user-attachments/assets/cca7e234-2d00-4c95-a360-c3d95132faf2)
 ![Screenshot 2025-10-25 145850](https://github.com/user-attachments/assets/3f7d6cdd-d39e-4af9-8b2f-0d68c8eee95b)
-<img width="1896" height="888" alt="image" src="https://github.com/user-attachments/assets/24c28247-fe99-47ff-933d-1a87be2b2811" />
+![Screenshot 2025-11-25 104913](https://github.com/user-attachments/assets/b815e1e3-ee9d-4cea-814e-8767a96c5b9f)
+
 
 
 # Information Hub
