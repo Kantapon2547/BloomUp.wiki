@@ -16,7 +16,8 @@ Before starting, make sure you have the following installed:
 ## Installation Steps
 
 ### 1. Clone the Repository
-c
+
+```bash
 git clone https://github.com/Kantapon2547/BloomUp.git
 cd BloomUp
 ```
