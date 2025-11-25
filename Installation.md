@@ -110,13 +110,4 @@ POSTGRES_NAME=BloomUp_db
 POSTGRES_USER=postgres
 POSTGRES_PASSWORD=mypassword
 REACT_APP_GOOGLE_CLIENT_ID=846327272635-hnmgchffj7dja1pit529mt5oohtkl0vm.apps.googleusercontent.com
-
---- EMAIL SETTINGS ---
-MAIL_USERNAME=kantapon.he@ku.th
-MAIL_PASSWORD=wojehrlgswiygasg
-MAIL_FROM=kantapon.he@ku.th
-MAIL_PORT=587
-MAIL_SERVER=smtp.gmail.com
-MAIL_STARTTLS=True
-MAIL_SSL_TLS=False
 ```
