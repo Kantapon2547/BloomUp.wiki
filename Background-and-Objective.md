@@ -11,7 +11,7 @@ The purpose of BloomUp is to help students manage their personal habits more con
 - Support friendly, privacy-respecting challenges for peers and classes.
 - Ensure robust, secure, and reliable system management by developers/admins.
 
-### Major Features
+## Major Features
 - **Habit Management**:
 	 Students can create, track, and edit habits within predefined categories (e.g., Study, Health, Personal) or customize their own categories and tracking periods. The system calculates streaks to visualize consistency. A built-in task-synchronized timer supports focused work. The Timer page offers two modes—Pomodoro and Regular.
 
@@ -21,3 +21,13 @@ The purpose of BloomUp is to help students manage their personal habits more con
 - **Mental Well-being Features**: The application features a Gratitude Jar and Mood Log, allowing users to record daily moods and save positive memories (including image uploads) to build resilience.
 
 - **Analytics & Feedback** : BloomUp generates weekly and monthly recap reports with graphical visualizations. Automated motivational feedback is provided based on progress percentages. A Share feature allows users to share achievements and statistics externally.
+
+## Relation to original proposal
+The final software closely aligns with the original proposal submitted by our group Saiyuki. We successfully implemented the core objectives of combining productivity with mental health support.
+
+- **Scope Adherence**: All proposed user stories were implemented, including the separation of the Guest, Student, and Admin roles. The "Gratitude Jar" and "Predefined Feedback" logic were developed exactly as described in the initial requirements.
+
+- **Technology Stack**: We adhered to the proposed technical architecture, utilizing Next.js and React for the frontend, a FAST API for backend, and PostgreSQL for the database. The deployment strategy remained consistent with the use of Docker for containerization.
+
+- **Feature Evolution**: The proposal mentioned file handling for tasks; this was implemented to allow students to upload related documents and images to their gratitude entries and tasks. The gamification elements (badges and social sharing), which were part of the Motivation epic, were successfully integrated to enhance user engagement.
+
