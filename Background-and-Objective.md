@@ -10,3 +10,14 @@ The purpose of BloomUp is to help students manage their personal habits more con
 - Encourage reflection through a simple gratitude practice.
 - Support friendly, privacy-respecting challenges for peers and classes.
 - Ensure robust, secure, and reliable system management by developers/admins.
+
+### Major Features
+- **Habit Management**:
+	 Students can create, track, and edit habits within predefined categories (e.g., Study, Health, Personal) or customize their own categories and tracking periods. The system calculates streaks to visualize consistency. A built-in task-synchronized timer supports focused work. The Timer page offers two modes—Pomodoro and Regular.
+
+   - Pomodoro Mode: Automatically structures tasks into 25-minute focus sessions with short and long breaks. Tasks exceeding one session (e.g., 45 minutes of yoga) are automatically divided across multiple Pomodoro cycles.
+   - Regular Mode: A continuous timer without breaks.
+
+- **Mental Well-being Features**: The application features a Gratitude Jar and Mood Log, allowing users to record daily moods and save positive memories (including image uploads) to build resilience.
+
+- **Analytics & Feedback** : BloomUp generates weekly and monthly recap reports with graphical visualizations. Automated motivational feedback is provided based on progress percentages. A Share feature allows users to share achievements and statistics externally.
