@@ -4,8 +4,12 @@
 ![Screenshot 2025-11-25 105544](https://github.com/user-attachments/assets/a53c72c7-063c-4d8f-8f33-9532d88c8c6e)
 ![Screenshot 2025-11-25 105616](https://github.com/user-attachments/assets/8db017af-2d67-467d-a20a-11194e90dc11)
 
+BloomUp is a web-based habit tracking and self-care platform designed to help students manage academic responsibilities while supporting their mental well-being.
+
+---
 
 # Information Hub
+Here are the key resources to better understand and contribute to the project:
 * [Background and Objective](Background-and-Objective): Explore the project's goals, objectives, and overall scope
 * [User Stories](User-Stories): Discover the user needs and features we're addressing.
 * [Project Proposal](https://docs.google.com/document/d/1SbqJxDzCeouo_gEf_Rshsd-D2RGFNPK-2LkpiJmc81s/edit?usp=sharing): Detailed proposal document with scope, methods, and objectives.
