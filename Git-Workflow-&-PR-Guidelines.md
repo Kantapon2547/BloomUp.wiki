@@ -51,13 +51,13 @@
 Create a file at .github/PULL_REQUEST_TEMPLATE.md with the following content:
 
 ```text
-## 📝 Description
+## Description
 Briefly describe what this PR does and why it’s needed.  
 Example: “Added Gratitude Jar feature to allow users to store and view daily gratitude entries.”
 
 ---
 
-## 🧩 Type of Change
+## Type of Change
 Select all that apply:
 - [ ] feat — new functionality
 - [ ] fix — bug fix (non-breaking)
@@ -69,7 +69,7 @@ Select all that apply:
 
 ---
 
-## 🧪 Testing Checklist
+## Testing Checklist
 List what needs to be tested or verified:
 - [ ] Verified new feature works as intended
 - [ ] Checked responsiveness or layout
@@ -80,7 +80,7 @@ List what needs to be tested or verified:
 
 ---
 
-## ⚙️ Technical Checklist
+## Technical Checklist
 Before requesting a review, ensure:
 - [ ] Code follows project style guidelines
 - [ ] No console or runtime errors
@@ -92,7 +92,7 @@ Before requesting a review, ensure:
 
 ---
 
-## 🗄️ Database Changes
+## Database Changes
 - [ ] No database schema changes
 - [ ] Added new migrations
 - [ ] Modified existing migrations
